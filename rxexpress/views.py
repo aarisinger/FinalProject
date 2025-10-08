@@ -21,4 +21,8 @@ def PrescriptionField(request):
         PrescriptionField = PrescriptionField(request.Prescription)
 
 def dashboard(request):
-    return render(request, 'rxexpress/dashboard.html')
+        return render(request, 'rxexpress/dashboard.html')
+
+def login(request):
+    return render(request, 'rxexpress/accounts/login.html')
+    
