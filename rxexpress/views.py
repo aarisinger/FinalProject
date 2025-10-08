@@ -25,4 +25,7 @@ def dashboard(request):
 
 def login(request):
     return render(request, 'rxexpress/accounts/login.html')
+
+def signup(request):
+     return render(request,'rxexpress/accounts/signup.html' )
     
